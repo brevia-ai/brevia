@@ -7,6 +7,10 @@ authors = [
   "Stefano Rosanelli <stefano.rosanelli@atlasconsulting.it>"
 ]
 readme = "README.md"
+license = "MIT"
+classifiers = [
+  "License :: OSI Approved :: MIT License"
+]
 homepage = "https://github.com/brevia-ai/brevia"
 repository = "https://github.com/brevia-ai/brevia"
 

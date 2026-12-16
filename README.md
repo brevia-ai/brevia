@@ -330,3 +330,7 @@ Or build the documentation in the `site/` folder using:
 ```bash
 mkdocs build --clean
 ```
+
+## License
+
+Brevia is developed by Atlas S.r.l. and released under the MIT License. See [LICENSE](LICENSE).

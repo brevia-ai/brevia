@@ -119,6 +119,7 @@ address or port.
 
 ## Licence and compatibility
 
-[MIT](https://github.com/brevia-ai/brevia/blob/1.x/LICENSE).
+Brevia is developed by Atlas S.r.l. and released under the MIT License.
+See [LICENSE](https://github.com/brevia-ai/brevia/blob/1.x/LICENSE).
 Brevia 1.0 is a new design; projects using
 [Brevia 0.15](https://github.com/brevia-ai/brevia) require a separate migration.
